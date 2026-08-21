@@ -1,0 +1,2 @@
+// image.ts
+export {}

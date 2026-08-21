@@ -1,0 +1,2 @@
+// historyApi.ts
+export {}

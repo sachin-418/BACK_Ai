@@ -1,0 +1,2 @@
+// useApi.ts
+export {}

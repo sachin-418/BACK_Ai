@@ -1,0 +1,2 @@
+// reportApi.ts
+export {}

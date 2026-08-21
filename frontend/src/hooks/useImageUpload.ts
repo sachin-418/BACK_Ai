@@ -1,0 +1,2 @@
+// useImageUpload.ts
+export {}
